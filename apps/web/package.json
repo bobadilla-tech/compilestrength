@@ -107,6 +107,7 @@
   "overrides": {
     "@types/react": "19.2.10",
     "@types/react-dom": "19.2.3",
-    "glob": "^13.0.7"
+    "glob": "^13.0.7",
+    "ws": "^8.23.4"
   }
 }
